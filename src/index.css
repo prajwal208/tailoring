@@ -206,6 +206,11 @@ address { font-style: normal; }
   flex-shrink: 0;
 }
 .logo strong { color: var(--maroon); }
+.logo-img {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
 .logo-icon {
   font-size: 1.5rem;
   color: var(--gold);
@@ -790,6 +795,10 @@ address { font-style: normal; }
   font-size: 1.4rem;
   color: var(--white);
   margin-bottom: 1rem;
+}
+.footer-logo .logo-img {
+  width: 36px;
+  height: 36px;
 }
 .footer-brand p {
   font-size: 0.9rem;

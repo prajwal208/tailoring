@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="footer-grid">
         <div className="footer-brand">
           <Link to="/" className="footer-logo">
-            <span className="logo-icon" aria-hidden="true">✂</span>
+            <img src="/logo.svg" alt="" className="logo-img" aria-hidden="true" />
             Laxmi Tailoring
           </Link>
           <p>

@@ -17,7 +17,7 @@ export default function Header() {
     <header className="site-header">
       <div className="header-inner">
         <Link to="/" className="logo" onClick={() => setMenuOpen(false)}>
-          <span className="logo-icon" aria-hidden="true">✂</span>
+          <img src="/logo.svg" alt="" className="logo-img" aria-hidden="true" />
           <span className="logo-text">
             <strong>Laxmi</strong> Tailoring
           </span>

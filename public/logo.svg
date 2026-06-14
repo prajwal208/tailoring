@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="56" fill="#7a1f2e"/>
+  <circle cx="60" cy="60" r="52" stroke="#c9a84c" stroke-width="2" fill="none" opacity="0.6"/>
+  <g transform="translate(60 58)" fill="#c9a84c">
+    <circle cx="-14" cy="0" r="10" fill="none" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="14" cy="0" r="10" fill="none" stroke="#c9a84c" stroke-width="3"/>
+    <path d="M-4 0 L4 0 M0 -4 L0 4" stroke="#faf6f0" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-14 -6 L-22 -18 M14 -6 L22 -18" stroke="#c9a84c" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M-22 -18 L-18 -22 M22 -18 L18 -22" stroke="#e8d5a0" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="60" y="98" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#faf6f0" letter-spacing="1">LAXMI</text>
+</svg>
